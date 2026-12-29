@@ -1,6 +1,7 @@
 # WebSocket relay server for two-player games
 
 ![Node.js](https://img.shields.io/badge/Node.js-WebSocket-339933)
+[![MIT license](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A tiny Node.js server that connects two players through a private room. One creates the room and gets a code of four characters, the other joins with the code, and from then on every message goes from one to the other. The server does not know the rules of the game, so any two-player game can use it.
 
@@ -46,5 +47,9 @@ Every message is a line of text.
 - A room has two players and disappears when one of them leaves.
 - There are no accounts, no encryption and no limits on the traffic. A room code keeps strangers out by chance, not by security. On the internet, put the server behind a proxy with TLS and use `wss://`.
 - Rooms are kept in memory: a restart closes them all.
+
+## License
+
+[MIT](LICENSE)
 
 *Silence is golden.*
