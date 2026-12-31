@@ -5,7 +5,7 @@
 
 A tiny Node.js server that connects two players through a private room. One creates the room and gets a code of four characters, the other joins with the code, and from then on every message goes from one to the other. The server does not know the rules of the game, so any two-player game can use it.
 
-It was written for the duel of [Dread Light](https://github.com/tiadiff/dread-light), a retro FPS in C#.
+It was written for the duel of Dread Light, a retro FPS in C#.
 
 ## Run it
 
@@ -20,12 +20,7 @@ npm start
 
 The server listens on port 8080, or on the one in the `PORT` environment variable, as most hosting services expect.
 
-To play Dread Light through it, set the address before starting the game:
-
-```powershell
-$env:DREADLIGHT_RELAY_URL = 'ws://192.168.1.20:8080'
-.\3dengine.exe
-```
+Then give your game the address of the server. On a local network it looks like `ws://192.168.1.20:8080`.
 
 ## Protocol
 
